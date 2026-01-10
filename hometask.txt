@@ -1,5 +1,43 @@
-Отличия ветки master и ветки demo:
+Сравнение веток master и origin/demo
+====================================
 
-- human.txt изменён в master (включены изменения из веток hat и boots_buttons)
-- README изменён в master (изменения отсутствуют в demo)
-- Остальные файлы идентичны
+Содержимое файла human.txt:
+- master и demo содержат идентичное содержимое файла human.txt
+- Оба файла отображают человека с шляпой (hat), ботинками (boots) и кнопками (buttons)
+
+Отличия между веток:
+====================
+
+1. Файл README:
+   - В master: "Create release branch with human (master) in boots (boots branch) and hat (hat branch) with nice buttons on his jacket (buttons branch)"
+   - В demo: "Create release branch with human (master) in boots (boots branch) and hat (hat branch)."
+   
+   Отличие: В master описание упоминает "with nice buttons on his jacket (buttons branch)", 
+   в то время как в demo это упоминание отсутствует.
+
+2. Файл human.txt:
+   - Идентичны в обоих ветках
+
+Вывод:
+======
+Основное отличие между master и demo - это содержимое файла README.
+В master версия содержит дополнительное описание о кнопках на куртке (buttons branch),
+а в demo - более краткое описание без упоминания кнопок.
+
+Коммиты в удаленном репозитории (GitHub):
+============================================
+1. 3f26c9a - Add hometask.txt with comparison of master and demo branches
+2. 133611b - Merge branch 'boots_buttons'
+3. 8bb7b7b - Merge remote-tracking branch 'origin/hat'
+4. d84457c - Merge buttons
+5. 19aefda - Merge boots
+6. 1ebbb72 - Merge branch 'buttons' into demo
+7. df455a7 - fix readme
+8. 1db7b7a - dots
+9. 079fa1b - README added
+10. 13e0611 - Merge branch 'boots' into release
+11. 152f859 - boots
+12. 949c4a1 - heat added
+13. 7d5cd9d - init
+
+Всего коммитов: 13
